@@ -249,8 +249,6 @@ Production-oriented vehicle recognition and smart parking analytics.
 
 <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codingsuru&layout=compact&hide_border=true&bg_color=F0EFE6&title_color=111111&text_color=333333" />
 
-<img width="100%" src="https://streak-stats.demolab.com?user=codingsuru&hide_border=true&background=F0EFE6&ring=00CC00&fire=00CC00&currStreakLabel=111111&sideLabels=333333&dates=666666&currStreakNum=111111&sideNums=111111" />
-
 </div>
 
 ---
