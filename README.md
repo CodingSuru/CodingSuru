@@ -20,14 +20,10 @@
 |:---|:---|
 | NAME | Suryansh Singh |
 | ROLE | AI/ML Engineer |
-| LOCATION | Uttar Pradesh, India |
-| CURRENT WORK | Aerocadmy (Aeroworks Drone Technologies) |
 | SPECIALIZATION | Computer Vision · Medical Imaging · Agentic AI |
 | EXPERIENCE | AI/ML Engineering · Product Development |
 
 I'm an AI/ML Engineer who builds and ships intelligent systems, from real-time vehicle detection on CCTV streams to 3D CT reconstruction and multi-turn LLM agents.
-
-Currently working on AI for drone-technology products at **Aerocadmy**.
 
 I enjoy taking ideas from experimentation to working products, building practical AI applications, and exploring the intersection of machine learning, computer vision and intelligent automation.
 
@@ -46,7 +42,7 @@ I enjoy taking ideas from experimentation to working products, building practica
 
 **AI/ML ENGINEER**
 
-Aerocadmy (Aeroworks Drone Technologies Pvt. Ltd.)
+Aeroworks Drone Technologies Pvt. Ltd.
 
 - Designing, training and deploying ML models for drone-technology products.
 - Developing data pipelines and model preprocessing.
