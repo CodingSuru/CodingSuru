@@ -1,206 +1,318 @@
-```markdown
-<!-- ======================================================= -->
-<!--                 NEON CYBERPUNK PROFILE                  -->
-<!-- ======================================================= -->
+````markdown
+<!-- ====================================================== -->
+<!--              SURYANSH SINGH | PROFILE                  -->
+<!--              RETRO ENGINEERING UI                      -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:4B0082,70:8A2BE2,100:00E5FF&height=220&section=header&text=SURU&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20COMPUTER%20VISION&descSize=17&descAlignY=58" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=F0F0F0&height=165&section=header&text=SURYANSH%20SINGH&fontSize=42&fontColor=000000&fontAlignY=42&animation=fadeIn&desc=AI%20%2F%20ML%20ENGINEER%20%20%7C%20%20COMPUTER%20VISION%20%20%7C%20%20AGENTIC%20AI&descSize=12&descColor=333333&descAlignY=72"/>
 
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=AI%2FML+Developer;Building+Intelligent+Systems;Computer+Vision+%7C+Deep+Learning;LLM+Agents+%7C+Multi-Agent+Systems;Turning+Ideas+Into+Real+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=3000&pause=1000&color=00CC00&center=true&vCenter=true&width=700&height=45&lines=BUILDING+INTELLIGENT+SYSTEMS;COMPUTER+VISION+ENGINEERING;MEDICAL+IMAGING+%26+3D;LLM+AGENTS+%26+AI+SYSTEMS" />
 
 <br/>
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-Profile-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-00BFFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-Contact-FF00FF?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+![AI](https://img.shields.io/badge/AI-ENGINEERING-00CC00?style=flat-square&labelColor=333333)
+![ML](https://img.shields.io/badge/MACHINE-LEARNING-00CC00?style=flat-square&labelColor=333333)
+![CV](https://img.shields.io/badge/COMPUTER-VISION-00CC00?style=flat-square&labelColor=333333)
+![AGENTS](https://img.shields.io/badge/AGENTIC-AI-00CC00?style=flat-square&labelColor=333333)
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" />
+[ PORTFOLIO ](https://codingsuru.github.io) &nbsp;·&nbsp;
+[ LINKEDIN ](https://www.linkedin.com/in/suryansh-singh-5857a0263/) &nbsp;·&nbsp;
+[ EMAIL ](mailto:suruswork395@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+# 01 / ABOUT ME
 
 ```python
-class AIEngineer:
+class SuryanshSingh:
 
-    def __init__(self):
-        self.name = "Suru"
-        self.role = "AI/ML Developer"
-        self.languages = ["Python", "Java", "JavaScript"]
+    name = "Suryansh Singh"
+    alias = "Suru"
+    role = "AI/ML Engineer"
+    location = "Uttar Pradesh, India"
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Computer Vision",
-            "Deep Learning",
-            "LLM Agents",
-            "Reinforcement Learning",
-            "Game Development"
-        ]
+    specializations = [
+        "Computer Vision",
+        "Medical Imaging",
+        "Deep Learning",
+        "Agentic AI",
+        "Machine Learning"
+    ]
 
-        self.current_focus = [
-            "Intelligent AI Applications",
-            "Multi-Agent Systems",
-            "Real-Time Computer Vision",
-            "Production-Ready ML Systems"
-        ]
+    currently_building = [
+        "AI for Drone Technology",
+        "Real-Time ML Systems",
+        "Intelligent AI Agents"
+    ]
 
-    def say_hi(self):
-        print("Let's build something intelligent!")
+    philosophy = "Ideas -> Engineering -> Real Products"
 
-me = AIEngineer()
-me.say_hi()
+
+developer = SuryanshSingh()
 ```
 
-I'm an **AI/ML Developer** passionate about building intelligent applications and solving real-world problems through machine learning, computer vision, and modern AI technologies.
+I'm an **AI/ML Engineer** who builds and ships real-time computer vision, medical imaging, and LLM agent systems.
 
-I enjoy experimenting with new technologies, developing practical AI systems, and turning innovative ideas into working products.
+My work ranges from ANPR systems running on live CCTV streams to interactive 3D CT reconstruction and multi-turn AI agents.
 
-My interests span from real-time computer vision and deep learning to multi-turn LLM agents and intelligent automation.
+Currently, I'm working at **Aerocadmy (Aeroworks Drone Technologies)**, developing machine learning systems for drone-technology products.
 
-**My philosophy:** Build. Experiment. Break things. Learn. Improve. Repeat.
+I enjoy working on challenging engineering problems, experimenting with new technologies, and turning ideas into production-ready applications.
 
----
-
-## 🧠 TECH STACK & EXPERTISE
-
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" />
-</p>
-
-### 🤖 Machine Learning & Deep Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
-</p>
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement_Learning-DQN-8A2BE2?style=for-the-badge)
-
-### 👁️ Computer Vision
-
-<p>
-<img src="https://skillicons.dev/icons?i=opencv&theme=dark" />
-</p>
-
-![YOLO](https://img.shields.io/badge/YOLO-Computer_Vision-00FFFF?style=for-the-badge)
-![RT-DETR](https://img.shields.io/badge/RT--DETR-Object_Detection-8A2BE2?style=for-the-badge)
-![ByteTrack](https://img.shields.io/badge/ByteTrack-Multi_Object_Tracking-FF00FF?style=for-the-badge)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-Tracking-00BFFF?style=for-the-badge)
-![EasyOCR](https://img.shields.io/badge/EasyOCR-Text_Recognition-FF6B6B?style=for-the-badge)
-![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-008080?style=for-the-badge)
-![NIfTI](https://img.shields.io/badge/NIfTI-3D_Medical_Imaging-008080?style=for-the-badge)
-![Three.js](https://img.shields.io/badge/Three.js-3D_Reconstruction-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-
-### 🧩 LLMs & AI Agents
-
-![LLM Agents](https://img.shields.io/badge/LLM-Multi--Turn_Agents-8A2BE2?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/AI-Tool_Calling-00E5FF?style=for-the-badge)
-![Multi Agent](https://img.shields.io/badge/Architecture-Multi--Agent_Orchestration-FF00FF?style=for-the-badge)
-![SLM](https://img.shields.io/badge/Models-Small_Language_Models-4B0082?style=for-the-badge)
-
-### ⚙️ Backend, Infrastructure & MLOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,docker,kafka,git,oracle&theme=dark" />
-</p>
-
-![REST API](https://img.shields.io/badge/API-REST-00BFFF?style=for-the-badge)
-![RTSP](https://img.shields.io/badge/Streaming-RTSP%20%7C%20Live%20CCTV-8A2BE2?style=for-the-badge)
+**CURRENT STATUS:** Building AI systems. Solving real-world problems. Learning continuously.
 
 ---
 
-## 🚀 FEATURED PROJECTS
+# 02 / EXPERIENCE
+
+### [01] AEROCADMY
+**AI/ML Engineer · Remote**
+
+`SEP 2026 — PRESENT`
+
+- Designing, training and deploying ML models for drone-technology products.
+- Building data pipelines and preprocessing workflows for model development.
+- Collaborating with product and engineering teams to ship AI features.
+
+`MACHINE LEARNING` `DRONE TECHNOLOGY` `AI ENGINEERING`
+
+---
+
+### [02] PARKING POP
+**Lead / Only AI/ML Engineer · Contract · Remote**
+
+`SEP 2025 — SEP 2026`
+
+- Led end-to-end development of a real-time vehicle detection and ANPR system using YOLO and RT-DETR.
+- Integrated live CCTV/RTSP feeds with government databases, achieving 98.5% recognition accuracy.
+- Built multi-vehicle tracking and traffic-flow analysis for smart parking management.
+- Deployed full-stack systems using Flask, OpenCV and PyTorch.
+- Shipped an LLM customer-support agent with multi-turn reasoning and tool-calling.
+
+`YOLO` `RT-DETR` `ANPR` `LLM AGENTS` `OPENCV`
+
+---
+
+### [03] NIPPON DATA SYSTEMS LTD.
+**AI/ML Engineer Intern · Noida**
+
+`FEB 2025 — AUG 2025`
+
+- Built a seven-model computer vision suite for industrial safety monitoring, reducing manual safety audits by 95%.
+- Developed OCR pipelines for automated document extraction.
+- Built an NLP resume parser with automated validation against ground-truth samples.
+
+`COMPUTER VISION` `OCR` `NLP` `PYTHON`
+
+---
+
+# 03 / TECH STACK
+
+### PROGRAMMING LANGUAGES
+
+![Python](https://img.shields.io/badge/Python-00CC00?style=flat-square&logo=python&logoColor=000000)
+![Java](https://img.shields.io/badge/Java-00CC00?style=flat-square&logo=openjdk&logoColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-00CC00?style=flat-square&logo=javascript&logoColor=000000)
+
+### MACHINE LEARNING / DEEP LEARNING
+
+![PyTorch](https://img.shields.io/badge/PyTorch-333333?style=flat-square&logo=pytorch&logoColor=00FF00)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-333333?style=flat-square&logo=tensorflow&logoColor=00FF00)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-333333?style=flat-square&logo=scikitlearn&logoColor=00FF00)
+![NumPy](https://img.shields.io/badge/NumPy-333333?style=flat-square&logo=numpy&logoColor=00FF00)
+![Pandas](https://img.shields.io/badge/Pandas-333333?style=flat-square&logo=pandas&logoColor=00FF00)
+
+`REINFORCEMENT LEARNING` `DEEP Q-NETWORKS (DQN)`
+
+### COMPUTER VISION
+
+![OpenCV](https://img.shields.io/badge/OpenCV-00CC00?style=flat-square&logo=opencv&logoColor=000000)
+![YOLO](https://img.shields.io/badge/YOLO-00CC00?style=flat-square)
+![RT DETR](https://img.shields.io/badge/RT--DETR-00CC00?style=flat-square)
+![ByteTrack](https://img.shields.io/badge/ByteTrack-333333?style=flat-square&logoColor=00FF00)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-333333?style=flat-square)
+![EasyOCR](https://img.shields.io/badge/EasyOCR-333333?style=flat-square)
+
+`OBJECT DETECTION` `OBJECT TRACKING` `ANPR` `OCR`
+`LIVE CCTV / RTSP` `VIDEO ANALYTICS`
+
+### MEDICAL IMAGING & 3D
+
+![DICOM](https://img.shields.io/badge/DICOM-00CC00?style=flat-square)
+![NIfTI](https://img.shields.io/badge/NIfTI-00CC00?style=flat-square)
+![Three.js](https://img.shields.io/badge/Three.js-333333?style=flat-square&logo=threedotjs&logoColor=00FF00)
+
+`CT IMAGE PROCESSING` `TISSUE SEGMENTATION`
+`MARCHING CUBES` `3D RECONSTRUCTION`
+
+### LLMs & AGENTIC AI
+
+![LLMs](https://img.shields.io/badge/LLM_SYSTEMS-00CC00?style=flat-square)
+![Agents](https://img.shields.io/badge/MULTI--TURN_AGENTS-00CC00?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/TOOL_CALLING-333333?style=flat-square&logoColor=00FF00)
+![Multi Agent](https://img.shields.io/badge/MULTI--AGENT-333333?style=flat-square)
+![SLM](https://img.shields.io/badge/SLM-333333?style=flat-square)
+
+`MULTI-AGENT ORCHESTRATION` `SMALL LANGUAGE MODELS`
+
+### BACKEND & INFRASTRUCTURE
+
+![FastAPI](https://img.shields.io/badge/FastAPI-00CC00?style=flat-square&logo=fastapi&logoColor=000000)
+![Flask](https://img.shields.io/badge/Flask-00CC00?style=flat-square&logo=flask&logoColor=000000)
+![Docker](https://img.shields.io/badge/Docker-333333?style=flat-square&logo=docker&logoColor=00FF00)
+![Kafka](https://img.shields.io/badge/Kafka-333333?style=flat-square&logo=apachekafka&logoColor=00FF00)
+![Git](https://img.shields.io/badge/Git-333333?style=flat-square&logo=git&logoColor=00FF00)
+![Oracle](https://img.shields.io/badge/Oracle_DB-333333?style=flat-square&logo=oracle&logoColor=00FF00)
+
+`REST APIs` `DATA PIPELINES` `RTSP STREAM INTEGRATION`
+
+---
+
+# 04 / SELECTED PROJECTS
+
+> ENGINEERING LOG / SELECTED BUILDS
+
+### [01] DICOM → 3D WEB VIEWER
+
+`MEDICAL IMAGING` `THREE.JS` `DICOM` `NIFTI`
+
+Converts raw CT scans into interactive 3D web models.
+
+- Hounsfield-unit-based tissue segmentation.
+- Marching Cubes mesh generation.
+- Interactive Three.js visualization.
+- Clipping planes and tissue-volume analysis.
+
+**CORE IDEA:** Turning medical imaging data into interactive 3D visualizations.
+
+---
+
+### [02] BRAIN CT DIAGNOSTICS — LOGIC VS MODEL
+
+`MEDICAL AI` `DICOM` `MACHINE LEARNING`
+
+A comparative study of three diagnostic approaches:
+
+- Rule-based diagnostic system.
+- ML model trained on 30,000+ DICOM scans.
+- Hybrid model combining learned predictions and rule validation.
+
+Proposed a hybrid architecture where rules validate model outputs and conflicting results are flagged.
+
+**CORE IDEA:** Combining machine learning with logical validation.
+
+---
+
+### [03] PERIMETER INTRUSION DETECTION & TRACKING
+
+`YOLO` `BYTETRACK` `OPENCV` `FLASK`
+
+Real-time person detection and tracking on live video.
+
+- YOLO-based person detection.
+- ByteTrack-based object tracking.
+- Interactive polygon security zones.
+- Ray-casting breach checks using centroid and foot position.
+- Flask + Canvas dashboard with instant alerts and audit logs.
+
+**CORE IDEA:** Intelligent perimeter monitoring using computer vision.
+
+---
+
+### [04] AI LEAD-GENERATION ENGINE
+
+`LLM` `AI AGENTS` `AUTOMATION`
+
+An AI-powered B2B lead-generation system.
+
+- Reads product documentation.
+- Generates a structured ideal-customer profile.
+- Discovers matching buyer companies from the open web.
+- Classifies and scores potential leads.
+- Exports leads with a "Why this lead?" explanation.
+
+**CORE IDEA:** Using AI to transform product information into qualified business leads.
+
+---
+
+### [05] SNAKE AI — DEEP Q-LEARNING
+
+`PYTORCH` `REINFORCEMENT LEARNING` `DQN`
+
+Built and trained a Deep Q-Network agent from scratch.
+
+- Experience replay.
+- Neural-network-based Q-value prediction.
+- Autonomous game-playing agent.
+- CPU-based training.
+
+Training results: scores improved from approximately 0–5 to 20–40+ within 1–2 hours of CPU training.
+
+**CORE IDEA:** Teaching an agent to learn through experience and rewards.
+
+---
 
 <div align="center">
 
-<!-- Replace the repository names below with your actual repositories -->
-
-<a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true&bg_color=090014" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true&bg_color=090014" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_3&theme=tokyonight&hide_border=true&bg_color=090014" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_4&theme=tokyonight&hide_border=true&bg_color=090014" />
-</a>
+[ EXPLORE ALL REPOSITORIES →](https://github.com/codingsuru?tab=repositories)
 
 </div>
 
-### 🔬 What I Build
-
-- **Intelligent ML Applications** — Practical machine learning solutions for real-world problems.
-- **Computer Vision Systems** — Object detection, tracking, OCR, and real-time video analytics.
-- **AI Agents** — Multi-turn conversations, tool calling, and multi-agent orchestration.
-- **Medical Imaging & 3D Visualization** — DICOM/NIfTI processing and 3D reconstruction.
-- **Backend AI Systems** — APIs, real-time data pipelines, and AI-powered applications.
-
 ---
 
-## 📊 GITHUB STATISTICS
+# 05 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=00E5FF&icon_color=FF00FF&text_color=FFFFFF&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=00E5FF&text_color=FFFFFF" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=codingsuru&show_icons=true&hide_border=true&bg_color=F0F0F0&title_color=222222&text_color=333333&icon_color=00CC00&ring_color=00CC00&rank_icon=github" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=090014&ring=8A2BE2&fire=FF00FF&currStreakLabel=00E5FF" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codingsuru&layout=compact&hide_border=true&bg_color=F0F0F0&title_color=222222&text_color=333333" />
+
+<br/><br/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=codingsuru&hide_border=true&background=F0F0F0&ring=00CC00&fire=00CC00&currStreakLabel=333333&sideLabels=333333&currStreakNum=222222&sideNums=222222&dates=666666" />
 
 </div>
 
 ---
 
-## 📬 CONNECT WITH ME
+# 06 / CONNECT
 
 <div align="center">
 
-I'm always interested in discussing AI, machine learning, innovative projects, and new technologies.
+**HAVE AN INTERESTING AI PROBLEM OR PROJECT?**
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-090014?style=for-the-badge&logo=github&logoColor=00E5FF"/>
-</a>
+I'm always interested in connecting with people working on AI, ML, computer vision, medical imaging, and intelligent systems.
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-  <img src="https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
-</a>
+<br/>
 
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Gmail-090014?style=for-the-badge&logo=gmail&logoColor=FF00FF"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GITHUB-333333?style=for-the-badge&logo=github&logoColor=00FF00)](https://github.com/codingsuru)
 
-<br/><br/>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-333333?style=for-the-badge&logo=linkedin&logoColor=00FF00)](https://www.linkedin.com/in/suryansh-singh-5857a0263/)
 
-### 💡 THINK. BUILD. INNOVATE.
+[![Email](https://img.shields.io/badge/EMAIL-333333?style=for-the-badge&logo=gmail&logoColor=00FF00)](mailto:suruswork395@gmail.com)
 
-**Thanks for visiting my profile!**
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-333333?style=for-the-badge&logo=googlechrome&logoColor=00FF00)](https://codingsuru.github.io)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:8A2BE2,100:090014&height=120&section=footer" />
+<br/>
+
+---
+
+### SYSTEM STATUS: BUILDING SOMETHING NEW
+
+**THINK. BUILD. EXPERIMENT. INNOVATE.**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF00&height=12&section=footer" />
+
+<sub>© SURYANSH SINGH · ENGINEERED WITH CURIOSITY.</sub>
 
 </div>
-```
+````
