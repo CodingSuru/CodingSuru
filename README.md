@@ -42,8 +42,6 @@ I enjoy taking ideas from experimentation to working products, building practica
 
 **AI/ML ENGINEER**
 
-Aeroworks Drone Technologies Pvt. Ltd.
-
 - Designing, training and deploying ML models for drone-technology products.
 - Developing data pipelines and model preprocessing.
 - Collaborating with product and engineering teams to ship AI features.
@@ -59,8 +57,6 @@ Aeroworks Drone Technologies Pvt. Ltd.
 <td valign="top">
 
 **LEAD / AI/ML ENGINEER**
-
-Parking POP · Contract
 
 - Led development of real-time vehicle detection and ANPR on CCTV/RTSP streams.
 - Achieved 98.5% recognition accuracy.
@@ -78,8 +74,6 @@ Parking POP · Contract
 <td valign="top">
 
 **AI/ML ENGINEER INTERN**
-
-Nippon Data Systems Ltd.
 
 - Developed a seven-model computer vision suite for industrial safety monitoring.
 - Reduced manual safety audits by 95%.
